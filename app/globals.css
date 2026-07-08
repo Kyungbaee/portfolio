@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Hyundai AutoEver text tone */
+  --foreground-rgb: 31, 31, 31;
+  /* white surfaces (cards) sit on the cool light-gray page background */
+  --background-rgb: 255, 255, 255;
+  /* Hyundai AutoEver blues: AutoEver Blue, Mid Blue, Light Blue */
+  --color-primary: 20, 114, 207;
+  --color-secondary: 10, 64, 127;
+  --color-point: 102, 179, 255;
+}
+
+html {
+  /* 상단 고정 헤더에 가려지지 않도록 앵커 스크롤 여백 */
+  scroll-padding-top: 5rem;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  /* Hyundai AutoEver cool light-gray background */
+  background: #f3f5f7;
+  letter-spacing: -0.025rem;
+}
+
+@layer base {
+  h1 {
+    @apply text-center text-3xl sm:text-4xl md:text-5xl font-bold leading-tight sm:leading-tight md:leading-tight lg:leading-tight;
+  }
+  h2 {
+    @apply text-center text-2xl sm:text-3xl md:text-3xl font-semibold mb-2;
+  }
+
+  section {
+    @apply w-full pt-16 pb-24 md:pt-20 md:pb-32 lg:pt-20 lg:pb-40;
+  }
+
+  a {
+    @apply underline underline-offset-2;
+  }
+  em {
+    @apply not-italic font-bold text-primary;
+  }
+
+  ul,
+  ol {
+    @apply list-inside -indent-5 pl-5;
+  }
+  ul {
+    @apply list-disc;
+  }
+  ol {
+    @apply list-decimal;
+  }
+}
+
+@layer components {
+  /* 카테고리 밑 설명(태그라인) — 작게 */
+  .section-title {
+    @apply text-sm md:text-base font-normal text-foreground/50 break-keep mb-8 md:mb-12 text-center;
+  }
+
+  .section-description {
+    @apply text-center text-sm md:text-base font-normal text-gray-400 mb-6 md:mb-8;
+  }
+
+  /* 필수 카테고리 제목(핵심 역량 / 기술 스택 및 도구 / 경력 사항 등) — 크게 */
+  .section-eyebrow {
+    @apply text-primary font-bold text-2xl md:text-3xl break-keep mb-2 text-center;
+  }
+
+  .overview-frame {
+    scrollbar-width: none;
+  }
+  .overview-frame.box::-webkit-scrollbar {
+    display: none;
+  }
+}
