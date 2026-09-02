@@ -10,16 +10,16 @@ const config: Config = {
   theme: {
     extend: {
       backgroundColor: {
-        dark: "rgb(3, 29, 59)",
+        dark: "rgb(45, 40, 33)",
         light: "#ffffff",
         sand: "#F3F5F7",
       },
       colors: {
-        /* Hyundai AutoEver palette: AutoEver Blue / Mid Blue / Deep Navy / Light-Blue tint */
-        blue: "#1472CF",
-        green: "#0A407F",
-        lime: "#031D3B",
-        sand: "#F1FAFF",
+        /* KB국민은행 tone-on-tone accents — text·fill 모두 가독성 확보 (warm charcoal → bronze → deep gold) */
+        blue: "#40382D",
+        green: "#6E5A2E",
+        lime: "#8A6A16",
+        sand: "#F3F5F7",
         black: "#1F1F1F",
         primary: "rgba(var(--color-primary), <alpha-value>)",
         secondary: "rgba(var(--color-secondary), <alpha-value>)",

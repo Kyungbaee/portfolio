@@ -59,7 +59,7 @@ const SecondShape: React.FC<SecondShapeProps> = () => {
         <motion.path
           className="path1"
           d="M50 65H150"
-          stroke="#0A407F"
+          stroke="#C9920E"
           strokeWidth="60"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -69,7 +69,7 @@ const SecondShape: React.FC<SecondShapeProps> = () => {
         <motion.path
           className="path2"
           d="M150 65L150 145"
-          stroke="#0A407F"
+          stroke="#C9920E"
           strokeWidth="60"
           strokeLinecap="round"
           strokeLinejoin="round"

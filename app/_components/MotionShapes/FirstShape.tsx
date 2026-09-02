@@ -40,7 +40,7 @@ const FirstShape = () => {
         <motion.path
           className="path1"
           d="M 50 65 L 150 65 L 150 145"
-          stroke="#1472CF"
+          stroke="#FFBC00"
           strokeWidth="60"
           strokeLinecap="round"
           strokeLinejoin="round"

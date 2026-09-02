@@ -10,6 +10,8 @@ const inter = Gothic_A1({
 });
 
 export const metadata: Metadata = {
+  // 상대경로(og:image·canonical 등)를 절대 URL로 만들 기준. 없으면 localhost:3000으로 박힘
+  metadataBase: new URL("https://kyungbae.kro.kr"),
   title: "김경배 | 백엔드 개발자",
   description:
     "데이터의 흐름을 읽어 병목을 분석하고 시스템 성능을 최적화하는 백엔드 개발자 김경배의 포트폴리오입니다. C++의 성능, Java의 안정성, Python의 유연함으로 서비스 트래픽에 맞춰 시스템을 최적화합니다.",

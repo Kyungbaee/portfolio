@@ -1,25 +1,12 @@
 "use client";
 
-import Image from "next/image";
-
 import FirstShape from "@/_components/MotionShapes/FirstShape";
 import SecondShape from "@/_components/MotionShapes/SecondShape";
 import ThirdShape from "@/_components/MotionShapes/ThirdShape";
 
 const MainSection = () => {
   return (
-    <div id="main" className="w-full pb-28 flex flex-col items-center">
-      <div className="z-40 mt-6 md:mt-8 mb-2">
-        <Image
-          src="/assets/company/hyundaiAutoEver.png"
-          alt="현대오토에버"
-          width={640}
-          height={360}
-          className="w-80 md:w-[28rem] h-auto object-contain"
-          priority
-        />
-      </div>
-
+    <div id="main" className="w-full pt-8 md:pt-12 pb-28 flex flex-col items-center">
       <div className="w-full relative flex justify-center scale-[32%] sm:scale-[40%] origin-bottom">
         <FirstShape />
         <SecondShape />

@@ -3,14 +3,14 @@
 @tailwind utilities;
 
 :root {
-  /* Hyundai AutoEver text tone */
+  /* warm charcoal text tone */
   --foreground-rgb: 31, 31, 31;
   /* white surfaces (cards) sit on the cool light-gray page background */
   --background-rgb: 255, 255, 255;
-  /* Hyundai AutoEver blues: AutoEver Blue, Mid Blue, Light Blue */
-  --color-primary: 20, 114, 207;
-  --color-secondary: 10, 64, 127;
-  --color-point: 102, 179, 255;
+  /* KB국민은행 tone-on-tone: warm charcoal(heading) → KB gold(mid) → KB Yellow(point) */
+  --color-primary: 64, 56, 45; /* warm charcoal — 제목·강조 텍스트 */
+  --color-secondary: 184, 134, 11; /* KB gold — 중간 톤 */
+  --color-point: 255, 188, 0; /* KB Yellow #FFBC00 — 포인트 액센트 */
 }
 
 html {
@@ -20,7 +20,7 @@ html {
 
 body {
   color: rgb(var(--foreground-rgb));
-  /* Hyundai AutoEver cool light-gray background */
+  /* cool light-gray page background */
   background: #f3f5f7;
   letter-spacing: -0.025rem;
 }
@@ -42,6 +42,8 @@ body {
   }
   em {
     @apply not-italic font-bold text-primary;
+    /* KB Yellow 하이라이터 강조 */
+    background-image: linear-gradient(transparent 55%, rgba(255, 188, 0, 0.5) 55%);
   }
 
   ul,

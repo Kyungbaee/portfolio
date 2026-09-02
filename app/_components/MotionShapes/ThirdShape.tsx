@@ -61,7 +61,7 @@ const ThirdShape = () => {
         <motion.path
           className="path1"
           d="M 60 55 L 60 145"
-          stroke="#031D3B"
+          stroke="#40382D"
           strokeWidth="45"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -72,7 +72,7 @@ const ThirdShape = () => {
         <motion.path
           className="path2"
           d="M 140 55 L 140 145"
-          stroke="#031D3B"
+          stroke="#40382D"
           strokeWidth="45"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -82,7 +82,7 @@ const ThirdShape = () => {
         <motion.path
           className="path3"
           d="M 60 100 L 140 100"
-          stroke="#031D3B"
+          stroke="#40382D"
           strokeWidth="45"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -92,7 +92,7 @@ const ThirdShape = () => {
         <motion.path
           className="path4"
           d="M 60 145 L 140 145"
-          stroke="#031D3B"
+          stroke="#40382D"
           strokeWidth="45"
           strokeLinecap="round"
           strokeLinejoin="round"
