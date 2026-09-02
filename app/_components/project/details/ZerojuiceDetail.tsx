@@ -36,6 +36,17 @@ const contributions = [
   },
   {
     index: 2,
+    title: "실시간 좌표 동기화 · 네트워크 패킷 최적화",
+    problem: "초당 10회 이상 발생하는 고빈도 좌표 데이터의 누적 지연(1.5초 이상)과 정합성 오류 발생",
+    body: "JSON을 경량 바이너리 프로토콜로 전환해 페이로드 60% 절감(30~40byte→12byte), 임베디드 보드와 서버 간 바이트 오더 불일치를 ByteBuffer로 처리. 이를 통해 평균 응답 지연을 500ms → 70ms 미만으로 85% 단축",
+    spec: [
+      { k: "페이로드", v: "30~40byte → 12byte", note: "60% 절감" },
+      { k: "바이트 오더", v: "ByteBuffer 처리", note: "임베디드·서버 불일치 해결" },
+      { k: "응답 지연", v: "500ms → 70ms 미만", note: "85% 단축" },
+    ],
+  },
+  {
+    index: 3,
     title: "끊김 없는 실시간 인증과 상태 동기화",
     problem: "안전한 인증과, 반복되는 새로고침으로 인한 상태 동기화 끊김 문제 발생",
     body: "Spring Security + JWT로 앱 사용자·관리자 권한 분리, 입차 후 주차 좌표·상태를 SSE로 클라이언트에 실시간 push. 연결을 한 번만 열어 완료 알림까지 수신",
@@ -46,7 +57,7 @@ const contributions = [
     ],
   },
   {
-    index: 3,
+    index: 4,
     title: "모바일 앱 — 입·출차 플로우와 결제 연계",
     problem: "앱에서의 입·출차 요청, 실시간 진행 확인, 결제까지 매끄러운 연결 필요",
     body: "React Native(Expo)로 입·출차 요청·진행 화면 구현, react-native-sse로 좌표·상태 실시간 추적. 카카오 로그인, iamport 결제 → 출차 연계, FCM 푸시 연동",
